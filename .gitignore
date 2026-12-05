@@ -1,0 +1,4 @@
+*.log
+last_*_run.txt
+Logs/
+*.tmp
